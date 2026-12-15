@@ -38,7 +38,7 @@ This project performs end-to-end data analysis using SQL on a dataset inspired b
 
 ## 🚀 Tools Used
 
-- PostgreSQL (or any standard SQL database)
+- PostgreSQL
 - SQL for all logic and analysis
 
 ---
